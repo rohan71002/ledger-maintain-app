@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: ledgerpro
+    env: node
+    region: singapore          # change to: oregon, frankfurt, ohio as needed
+    plan: free                 # free tier — upgrade if you need more
+
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATA_DIR
+        value: /data           # points to the persistent disk below
+
+    disk:
+      name: ledger-data
+      mountPath: /data         # Render mounts this disk here
+      sizeGB: 1                # 1 GB is plenty for data.json

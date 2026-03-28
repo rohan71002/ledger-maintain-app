@@ -1,0 +1,577 @@
+{
+  "items": [
+    {
+      "id": "item_001",
+      "name": "ARHAR DAAL",
+      "unit": "kg",
+      "createdAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "item_002",
+      "name": "CHANA DAAL",
+      "unit": "kg",
+      "createdAt": "2026-01-01T00:00:01.000Z"
+    },
+    {
+      "id": "item_003",
+      "name": "GHEE",
+      "unit": "kg",
+      "createdAt": "2026-01-01T00:00:02.000Z"
+    },
+    {
+      "id": "item_004",
+      "name": "GUD",
+      "unit": "kg",
+      "createdAt": "2026-01-01T00:00:03.000Z"
+    },
+    {
+      "id": "item_005",
+      "name": "HARA MOONG",
+      "unit": "kg",
+      "createdAt": "2026-01-01T00:00:04.000Z"
+    },
+    {
+      "id": "item_006",
+      "name": "HARI DAAL",
+      "unit": "kg",
+      "createdAt": "2026-01-01T00:00:05.000Z"
+    },
+    {
+      "id": "item_007",
+      "name": "KABULI CHANA",
+      "unit": "kg",
+      "createdAt": "2026-01-01T00:00:06.000Z"
+    },
+    {
+      "id": "item_008",
+      "name": "KALA CHANA",
+      "unit": "kg",
+      "createdAt": "2026-01-01T00:00:07.000Z"
+    },
+    {
+      "id": "item_009",
+      "name": "KALA MASOOR",
+      "unit": "kg",
+      "createdAt": "2026-01-01T00:00:08.000Z"
+    },
+    {
+      "id": "item_010",
+      "name": "KALA URAD",
+      "unit": "kg",
+      "createdAt": "2026-01-01T00:00:09.000Z"
+    },
+    {
+      "id": "item_011",
+      "name": "KALI DAAL",
+      "unit": "kg",
+      "createdAt": "2026-01-01T00:00:10.000Z"
+    },
+    {
+      "id": "item_012",
+      "name": "LAL MASOOR DAAL",
+      "unit": "kg",
+      "createdAt": "2026-01-01T00:00:11.000Z"
+    },
+    {
+      "id": "item_013",
+      "name": "MOONG MOGAR DAAL",
+      "unit": "kg",
+      "createdAt": "2026-01-01T00:00:12.000Z"
+    },
+    {
+      "id": "item_014",
+      "name": "RAJMA",
+      "unit": "kg",
+      "createdAt": "2026-01-01T00:00:13.000Z"
+    },
+    {
+      "id": "item_015",
+      "name": "REFINED OIL",
+      "unit": "ltr",
+      "createdAt": "2026-01-01T00:00:14.000Z"
+    },
+    {
+      "id": "item_016",
+      "name": "RICE",
+      "unit": "kg",
+      "createdAt": "2026-01-01T00:00:15.000Z"
+    },
+    {
+      "id": "item_017",
+      "name": "SALT",
+      "unit": "kg",
+      "createdAt": "2026-01-01T00:00:16.000Z"
+    },
+    {
+      "id": "item_018",
+      "name": "SUGAR",
+      "unit": "kg",
+      "createdAt": "2026-01-01T00:00:17.000Z"
+    },
+    {
+      "id": "item_019",
+      "name": "TEA LEAVES",
+      "unit": "kg",
+      "createdAt": "2026-01-01T00:00:18.000Z"
+    },
+    {
+      "id": "item_020",
+      "name": "URAD WHITE",
+      "unit": "kg",
+      "createdAt": "2026-01-01T00:00:19.000Z"
+    },
+    {
+      "id": "item_021",
+      "name": "BESAN",
+      "unit": "kg",
+      "createdAt": "2026-01-01T00:00:20.000Z"
+    },
+    {
+      "id": "item_022",
+      "name": "POHA",
+      "unit": "kg",
+      "createdAt": "2026-01-01T00:00:21.000Z"
+    },
+    {
+      "id": "item_023",
+      "name": "SUJI",
+      "unit": "kg",
+      "createdAt": "2026-01-01T00:00:22.000Z"
+    }
+  ],
+  "ledgers": [
+    {
+      "name": "Deepak Caterers",
+      "type": "party",
+      "id": "1774118883240",
+      "createdAt": "2026-03-21T18:48:03.240Z"
+    },
+    {
+      "name": "Heera Caterers",
+      "type": "party",
+      "id": "1774118886667",
+      "createdAt": "2026-03-21T18:48:06.667Z"
+    },
+    {
+      "name": "Ghanshyam Caterers",
+      "type": "party",
+      "id": "1774118889937",
+      "createdAt": "2026-03-21T18:48:09.937Z"
+    },
+    {
+      "name": "Aadhya Traders",
+      "type": "party",
+      "id": "1774118894355",
+      "createdAt": "2026-03-21T18:48:14.355Z"
+    },
+    {
+      "name": "Laxmi Traders",
+      "type": "party",
+      "id": "1774118897708",
+      "createdAt": "2026-03-21T18:48:17.708Z"
+    },
+    {
+      "name": "Cash",
+      "type": "cash",
+      "id": "1774118903056",
+      "createdAt": "2026-03-21T18:48:23.056Z"
+    },
+    {
+      "name": "Khilnani Ji",
+      "type": "supplier",
+      "id": "1774118909790",
+      "createdAt": "2026-03-21T18:48:29.790Z"
+    },
+    {
+      "name": "Dilip Kinger",
+      "type": "supplier",
+      "id": "1774626167625",
+      "createdAt": "2026-03-27T15:42:47.625Z"
+    },
+    {
+      "name": "Kodandas Aioldas",
+      "type": "party",
+      "id": "1774626227956",
+      "createdAt": "2026-03-27T15:43:47.956Z"
+    }
+  ],
+  "entries": [
+    {
+      "type": "item_send",
+      "ledgerId": "1774118883240",
+      "date": "2026-03-12",
+      "narration": "Challan No. C-0137 and C-0143",
+      "items": [
+        {
+          "itemId": "item_001",
+          "qty": 30,
+          "rate": 92,
+          "value": 2760
+        },
+        {
+          "itemId": "item_002",
+          "qty": 60,
+          "rate": 64,
+          "value": 3840
+        },
+        {
+          "itemId": "item_003",
+          "qty": 135,
+          "rate": 600,
+          "value": 81000
+        },
+        {
+          "itemId": "item_011",
+          "qty": 60,
+          "rate": 88,
+          "value": 5280
+        },
+        {
+          "itemId": "item_013",
+          "qty": 150,
+          "rate": 93,
+          "value": 13950
+        },
+        {
+          "itemId": "item_015",
+          "qty": 1650,
+          "rate": 152,
+          "value": 250800
+        }
+      ],
+      "value": 357630,
+      "id": "1774119083531",
+      "createdAt": "2026-03-21T18:51:23.531Z"
+    },
+    {
+      "type": "item_send",
+      "ledgerId": "1774118886667",
+      "date": "2026-03-12",
+      "narration": "Challan No. C-0144",
+      "items": [
+        {
+          "itemId": "item_015",
+          "qty": 450,
+          "rate": 152,
+          "value": 68400
+        }
+      ],
+      "value": 68400,
+      "id": "1774119132432",
+      "createdAt": "2026-03-21T18:52:12.432Z"
+    },
+    {
+      "type": "item_send",
+      "ledgerId": "1774118889937",
+      "date": "2026-03-18",
+      "narration": "Challan No. C-0142 and C-0149",
+      "items": [
+        {
+          "itemId": "item_001",
+          "qty": 30,
+          "rate": 92,
+          "value": 2760
+        },
+        {
+          "itemId": "item_002",
+          "qty": 60,
+          "rate": 64,
+          "value": 3840
+        },
+        {
+          "itemId": "item_006",
+          "qty": 30,
+          "rate": 90,
+          "value": 2700
+        },
+        {
+          "itemId": "item_007",
+          "qty": 60,
+          "rate": 68,
+          "value": 4080
+        },
+        {
+          "itemId": "item_008",
+          "qty": 30,
+          "rate": 63,
+          "value": 1890
+        },
+        {
+          "itemId": "item_012",
+          "qty": 60,
+          "rate": 69.5,
+          "value": 4170
+        },
+        {
+          "itemId": "item_013",
+          "qty": 60,
+          "rate": 93,
+          "value": 5580
+        },
+        {
+          "itemId": "item_014",
+          "qty": 30,
+          "rate": 91,
+          "value": 2730
+        },
+        {
+          "itemId": "item_015",
+          "qty": 1875,
+          "rate": 152,
+          "value": 285000
+        },
+        {
+          "itemId": "item_016",
+          "qty": 1390,
+          "rate": 45.5,
+          "value": 63245
+        },
+        {
+          "itemId": "item_018",
+          "qty": 1200,
+          "rate": 45.5,
+          "value": 54600
+        },
+        {
+          "itemId": "item_020",
+          "qty": 30,
+          "rate": 100,
+          "value": 3000
+        },
+        {
+          "itemId": "item_021",
+          "qty": 50,
+          "rate": 100,
+          "value": 5000
+        },
+        {
+          "itemId": "item_022",
+          "qty": 20,
+          "rate": 50,
+          "value": 1000
+        },
+        {
+          "itemId": "item_023",
+          "qty": 30,
+          "rate": 60,
+          "value": 1800
+        }
+      ],
+      "value": 441395,
+      "id": "1774119401835",
+      "createdAt": "2026-03-21T18:56:41.835Z"
+    },
+    {
+      "type": "item_send",
+      "ledgerId": "1774118894355",
+      "date": "2026-03-16",
+      "narration": "Challan No. C-0147",
+      "items": [
+        {
+          "itemId": "item_001",
+          "qty": 390,
+          "rate": 92,
+          "value": 35880
+        },
+        {
+          "itemId": "item_002",
+          "qty": 1828.86,
+          "rate": 64,
+          "value": 117047.04
+        },
+        {
+          "itemId": "item_005",
+          "qty": 690,
+          "rate": 90,
+          "value": 62100
+        },
+        {
+          "itemId": "item_006",
+          "qty": 120,
+          "rate": 90,
+          "value": 10800
+        },
+        {
+          "itemId": "item_007",
+          "qty": 270,
+          "rate": 68,
+          "value": 18360
+        },
+        {
+          "itemId": "item_008",
+          "qty": 90,
+          "rate": 63,
+          "value": 5670
+        },
+        {
+          "itemId": "item_009",
+          "qty": 390,
+          "rate": 69.5,
+          "value": 27105
+        },
+        {
+          "itemId": "item_010",
+          "qty": 1678.3,
+          "rate": 85,
+          "value": 142655.5
+        },
+        {
+          "itemId": "item_011",
+          "qty": 1050,
+          "rate": 88,
+          "value": 92400
+        },
+        {
+          "itemId": "item_012",
+          "qty": 510,
+          "rate": 69.5,
+          "value": 35445
+        },
+        {
+          "itemId": "item_013",
+          "qty": 1020,
+          "rate": 93,
+          "value": 94860
+        },
+        {
+          "itemId": "item_014",
+          "qty": 780,
+          "rate": 91,
+          "value": 70980
+        }
+      ],
+      "value": 713302.54,
+      "id": "1774119655513",
+      "createdAt": "2026-03-21T19:00:55.513Z"
+    },
+    {
+      "type": "item_send",
+      "ledgerId": "1774118897708",
+      "date": "2026-03-16",
+      "narration": "Challan No. C-0146 and C-0148",
+      "items": [
+        {
+          "itemId": "item_015",
+          "qty": 2250,
+          "rate": 152,
+          "value": 342000
+        }
+      ],
+      "value": 342000,
+      "id": "1774119740181",
+      "createdAt": "2026-03-21T19:02:20.181Z"
+    },
+    {
+      "type": "cash_receive",
+      "ledgerId": "1774118889937",
+      "date": "2026-03-21",
+      "narration": "Received Cash from GhanshyamTraders",
+      "cashLedgerId": "1774118903056",
+      "value": 200000,
+      "id": "1774120609247",
+      "createdAt": "2026-03-21T19:16:49.247Z",
+      "updatedAt": "2026-03-27T15:55:01.545Z"
+    },
+    {
+      "type": "cash_send",
+      "ledgerId": "1774118909790",
+      "date": "2026-03-21",
+      "narration": "Deposited Cash received from GhanshyamTraders",
+      "cashLedgerId": "1774118903056",
+      "value": 200000,
+      "id": "1774120681035",
+      "createdAt": "2026-03-21T19:18:01.035Z",
+      "updatedAt": "2026-03-27T15:54:28.079Z"
+    },
+    {
+      "type": "item_send",
+      "ledgerId": "1774626227956",
+      "date": "2026-03-22",
+      "narration": "Challan No. C-0153",
+      "items": [
+        {
+          "itemId": "item_016",
+          "qty": 545,
+          "rate": 100,
+          "value": 54500
+        }
+      ],
+      "value": 54500,
+      "id": "1774626264719",
+      "createdAt": "2026-03-27T15:44:24.719Z",
+      "updatedAt": "2026-03-27T15:48:29.115Z"
+    },
+    {
+      "type": "item_send",
+      "ledgerId": "1774118889937",
+      "date": "2026-03-26",
+      "narration": "Challan No. C-0159",
+      "items": [
+        {
+          "itemId": "item_015",
+          "qty": 825,
+          "rate": 152,
+          "value": 125400
+        }
+      ],
+      "value": 125400,
+      "id": "1774626480704",
+      "createdAt": "2026-03-27T15:48:00.704Z",
+      "updatedAt": "2026-03-27T15:48:43.624Z"
+    },
+    {
+      "type": "item_send",
+      "ledgerId": "1774118897708",
+      "date": "2026-03-26",
+      "narration": "Challan No. C-0158",
+      "items": [
+        {
+          "itemId": "item_018",
+          "qty": 1500,
+          "rate": 42.8,
+          "value": 64199.99999999999
+        }
+      ],
+      "value": 64199.99999999999,
+      "id": "1774626574494",
+      "createdAt": "2026-03-27T15:49:34.494Z"
+    },
+    {
+      "type": "item_send",
+      "ledgerId": "1774118897708",
+      "date": "2026-03-27",
+      "narration": "Challan No. C-0161",
+      "items": [
+        {
+          "itemId": "item_018",
+          "qty": 1500,
+          "rate": 42,
+          "value": 63000
+        }
+      ],
+      "value": 63000,
+      "id": "1774626592361",
+      "createdAt": "2026-03-27T15:49:52.361Z"
+    },
+    {
+      "type": "cash_receive",
+      "ledgerId": "1774118894355",
+      "date": "2026-03-26",
+      "narration": "Received Cash from Aadhya Traders",
+      "cashLedgerId": "1774118903056",
+      "value": 500000,
+      "id": "1774626671321",
+      "createdAt": "2026-03-27T15:51:11.321Z"
+    },
+    {
+      "type": "cash_send",
+      "ledgerId": "1774626167625",
+      "date": "2026-03-26",
+      "narration": "Deposited Cash received from Aadhya Traders",
+      "cashLedgerId": "1774118903056",
+      "value": 500000,
+      "id": "1774626702436",
+      "createdAt": "2026-03-27T15:51:42.436Z"
+    }
+  ]
+}
